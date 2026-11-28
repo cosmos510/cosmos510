@@ -1,6 +1,4 @@
-<img width="1792" height="592" alt="banner" src="https://github.com/user-attachments/assets/dc8d1d0e-6361-4ab3-8408-953967fd1905" />
-
-
+<img width="1400" height="350" alt="banner" src="https://github.com/user-attachments/assets/460a1b78-fd0a-47d7-b315-64fb774524bd" />
 
 # Maxime Martin | Building FixAlly
 
