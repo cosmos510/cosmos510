@@ -1,44 +1,44 @@
-![Header Banner](https://github.com/user-attachments/assets/6f5f6a01-56d8-4473-a0b8-dc3b189eff81)
+![FixAlly Banner](<img width="1792" height="592" alt="banner" src="https://github.com/user-attachments/assets/d3ce1fe1-a15e-4c79-8e4b-1d9635649efe" />)
 
-# Maxime Martin | Founder of Webamax
 
-Fullstack Engineer specializing in the intersection of **Machine Learning** and **High-Performance Web Systems**. I build robust digital architectures that turn complex AI models into scalable, production-ready business solutions.
+# Maxime Martin | Building FixAlly
+
+Fullstack & Frontend Engineer focused on **Web Accessibility**, **Design Systems**, and **High-Performance Web Architecture**. Currently building **FixAlly**, developer-first web accessibility tooling (private beta wrapping up soon).
+
+- **Private Beta:** [Request access](https://www.fixally.dev)
 
 ---
 
 ## [01] Technical Expertise
 
-- **Artificial Intelligence:** PyTorch, TensorFlow, Scikit-learn (Computer Vision & NLP)
-- **Web & Graphics:** React, Next.js, Vue.js, Django, FastAPI, Node.js, Three.js / WebGL
-- **Infrastructure:** Linux Server Hardening, Docker, CI/CD, SRE Practices
+- **Accessibility & UI Engineering:** WCAG compliance, keyboard & screen-reader flows, React, Next.js, Vue.js, Design Systems
+- **Backend & AI Systems:** Python, FastAPI, Django, Node.js, PyTorch (applied ML & inference)
+- **Infrastructure & Quality:** Automated/manual testing, CI/CD, Linux server hardening, Docker
 
 ## [02] Key Projects
 
+- **[FixAlly](https://www.fixally.dev)** *(Private beta wrapping up soon)*
+  *Developer-first web accessibility tooling designed to catch real UI & component issues before production.*
 - **[Parle-avec-tes-mains](https://parle-avec-tes-mains.fr)**
-  *Real-time ASL fingerspelling recognition leveraging Computer Vision & MediaPipe in the browser.*
+  *Real-time ASL fingerspelling recognition in the browser using Computer Vision & MediaPipe.*
 - **[Corpus LSF](https://ia.lsf.webamax.fr)**
-  *Crowdsourcing platform designed to collect LSF gesture datasets for AI training (Next.js & Supabase).*
-- **[EuropiaTech](https://europiatech.eu)**
-  *Automated tech blog with AI content pipeline — RSS aggregation, Groq LLM generation, Discord approval workflow & GitHub API publishing.*
+  *Platform for collecting LSF gesture datasets for AI models (Next.js & Supabase).*
 - **[Neon Racer](https://neon-race.vercel.app)**
-  *Futuristic 3D racing web application showcasing WebGL & Three.js 60 FPS optimization.*
-- **[Webamax](https://webamax.fr)**
-  *High-performance web architecture and AI-driven digital strategies for modern businesses.*
-- **Core Systems**
-  *Developing secure, hardened server environments for deploying optimized ML inference engines.*
+  *3D racing web application showcasing WebGL & Three.js 60 FPS performance.*
+- **Webamax**
+  *Web engineering and technical delivery background (transitioning primary focus toward FixAlly).*
 
 ## [03] Focus & Areas of Interest
 
-- **Production AI:** Bridging the gap between ML research and real-world deployment, with a focus on optimized PyTorch inference.
-- **System Hardening:** Building resilient, "security-first" server infrastructures to protect data and ensure high availability.
-- **Next-Gen Search:** Exploring how Generative AI transforms information discovery and web visibility (GEO).
+- **Practical Accessibility:** Catching silent accessibility regressions in React components, abstractions, and complex UIs.
+- **DX vs. Quality:** Building reliable guardrails without slowing down engineering velocity.
+- **Resilient Systems:** Keeping web apps and server environments fast, secure, and maintainable in production.
 
 ## [04] The Philosophy
 
-I treat code as a craft and infrastructure as a fortress. Whether I am training a neural network or securing a production server, my focus is on **reliability, security, and measurable impact**. I don't just ship features; I deliver stable, high-performance systems.
+I treat code as a craft and reliability as a baseline. Whether I am refining component behavior, auditing accessibility, or hardening a server, my focus is on **clarity, stability, and practical impact**.
 
 ## [05] Connect
 
-- **Web:** [webamax.fr](https://webamax.fr)
+- **FixAlly Beta:** [Request access](https://www.fixally.dev)
 - **LinkedIn:** [Maxime Martin](https://www.linkedin.com/in/maxime-martin-090731aa/)
-- **Email:** contact@webamax.fr
